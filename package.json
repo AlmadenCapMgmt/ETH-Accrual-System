@@ -1,0 +1,26 @@
+{
+  "name": "ethaccrual",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "dev": "nodemon src/index.ts",
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["ethereum", "cryptocurrency", "trading", "blockchain", "web3", "defi", "testnet", "automation"],
+  "author": "",
+  "license": "MIT",
+  "description": "Automated strategic ETH investment tool that monitors price movements and triggers Sepolia testnet faucet requests during favorable market conditions",
+  "dependencies": {
+    "@types/node": "^24.3.0",
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "ethers": "^6.15.0",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2"
+  }
+}
